@@ -1,5 +1,5 @@
 # Hi, I'm Kadheera Kushi 👋
-Power BI Developer | Data Analyst based in Hyderabad
+Power BI Developer | Data Analyst based in India
 
 ## 🛠️ Skills
 Power BI · DAX · Power Query · SQL · Excel · Star Schema · RLS
