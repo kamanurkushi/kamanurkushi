@@ -1,4 +1,4 @@
-# Hi, I'm Kushi 👋
+# Hi, I'm Kadheera Kushi 👋
 Power BI Developer | Data Analyst based in Hyderabad
 
 ## 🛠️ Skills
