@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Kushi 👋
+Power BI Developer | Data Analyst based in Hyderabad
 
-<!--
-**kamanurkushi/kamanurkushi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🛠️ Skills
+Power BI · DAX · Power Query · SQL · Excel · Star Schema · RLS
 
-Here are some ideas to get you started:
+## 📊 Projects
+| Project | Tools |
+|---|---|
+| Sales Analytics Dashboard | Power BI, DAX, Power Query |
+| Sales Performance Dashboard | Power BI, DAX, RANKX |
+| HR Analytics Dashboard | Power BI, DAX, RLS |
+| Student Database | SQL |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Connect with me
+LinkedIn: [www.linkedin.com/in/kamanur-kadheera-kushi-87a7652b7]
